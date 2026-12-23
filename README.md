@@ -34,7 +34,7 @@ I am a fourth-year Software Engineering student at BSUIR. And I simply enjoy und
 
 ## 📚 What's here
 
-There are no recent cybersecurity pet projects here yet: I switched fields not long ago, and right now I would rather take apart someone else's malware than write my own. What you will find instead is a solid university archive: labs and coursework in software engineering. They give a good picture of where I started: C/C++, C#, algorithms and data structures, networking, operating systems, and systems programming.
+There are no recent cybersecurity pet projects here yet: I switched fields not long ago, so my main project right now is self-education. I am brushing up on malware analysis, reverse engineering, and binary exploitation. What you will find instead is a solid university archive: labs and coursework in software engineering. They give a good picture of where I started: C/C++, C#, algorithms and data structures, networking, operating systems, and systems programming.
 
 My four latest course projects are pinned on my profile. The rest of my labs and coursework are in the same account.
 
