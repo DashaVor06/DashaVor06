@@ -53,8 +53,8 @@ My four latest course projects are pinned on my profile. The rest of my labs and
 
 ## 📫 Contact me
 
-- GitHub: [[https://github.com/DashaVor06]]
-- LinkedIn: [[https://www.linkedin.com/in/dasha-vorobei/]]
+- GitHub: [https://github.com/DashaVor06](https://github.com/DashaVor06)
+- LinkedIn: [https://www.linkedin.com/in/dasha-vorobei/](https://www.linkedin.com/in/dasha-vorobei/)
 - Gmail: [dashavorobei.ds@gmail.com](mailto:dashavorobei.ds@gmail.com)
 
 Open to professional connections in reverse engineering, malware analysis, and information security.
